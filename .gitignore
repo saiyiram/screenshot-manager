@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+*.sqlite3
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# IDE
+.idea/
+
+# OneDrive temp
+~$*
